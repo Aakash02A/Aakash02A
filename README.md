@@ -1,8 +1,8 @@
 # Hey There! 👋
 
-### *Backend Engineer | Secure API Development | Exploring Autonomous AI*
+### *Backend Developer | Secure API Development | Exploring AI Engineering*
 
-**I'm Aakash**, a Backend Developer focused on building applications with Java, Spring Boot, SQL, and REST APIs. I build secure, scalable backend APIs while exploring the intersection of defensive software development and autonomous Agentic AI.
+**I'm Aakash**, a Backend Developer focused on building applications with Java, Spring Boot, SQL, and REST APIs. I build secure, scalable backend systems while exploring the intersection of backend engineering, Generative AI, and autonomous AI agents.
 
 ## 🛠 Tech Stack
 
